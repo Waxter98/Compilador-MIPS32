@@ -1,0 +1,8 @@
+// Provoca más de 1000 llamadas anidadas
+int recursiva(int n) {
+    return recursiva(n + 1);
+}
+
+void main() {
+    imprimir(recursiva(0));
+}

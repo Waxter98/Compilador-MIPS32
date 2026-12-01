@@ -1,0 +1,8 @@
+// La función int puede alcanzar el final sin ejecutar return
+int sinRetorno(int n) {
+    if (n > 0) return n;
+}
+
+void main() {
+    imprimir(sinRetorno(0));
+}

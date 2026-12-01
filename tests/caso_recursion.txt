@@ -1,0 +1,15 @@
+// Recursividad combinada con un ciclo while
+int factorial(int n) {
+    if (n <= 1) return 1;
+    return n * factorial(n - 1);
+}
+
+void main() {
+    int i = 1;
+    int resultado = 1;
+    while (i <= 5) {
+        resultado = factorial(i);
+        imprimir("Factorial:", i, resultado);
+        i = i + 1;
+    }
+}
